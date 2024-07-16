@@ -1,1 +1,0 @@
-We will discuss about different data types in python
