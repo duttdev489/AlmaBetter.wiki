@@ -1,1 +1,1 @@
-Welcome to the AlmaBetter wiki!
+Learn basics of python
