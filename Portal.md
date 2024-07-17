@@ -3,5 +3,5 @@
 * [Simplilearn](https://lms.simplilearn.com/dashboard)
 
 
-* [Anaconda/jupyter Notebook](https://nb.anaconda.cloud/jupyterhub)
+* [Anaconda/jupyter Notebook](https://nb.anaconda.cloud/)
 
