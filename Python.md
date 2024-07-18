@@ -21,11 +21,16 @@ Identity operators are often used in Python to compare objects for equality. Sin
 # List using +
 
 lst = [1,2,3]
+
 lst2 = [4,5,6]
+
 lst + lst2 
+
 [ 1,2,3,4,5,6]
 
 # List using *
 lst = [1,2,3]
+
 lst2 = lst *2
+
 [1,2,3,1,2,3]
