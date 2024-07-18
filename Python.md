@@ -34,3 +34,14 @@ lst = [1,2,3]
 lst2 = lst *2
 
 [1,2,3,1,2,3]
+
+# Shallow Copy
+* the original object is not affected if the changes are made to the shallow copy
+
+dic = { 'name' : 'Devil' , 'dept': 'Harsa', 'grade' : 'D'}
+
+dic_copy = dic.copy()
+
+del dic_copy['grade'] 
+
+dic will be same however grade will be removed from dic_copy 
