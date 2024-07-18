@@ -45,3 +45,8 @@ dic_copy = dic.copy()
 del dic_copy['grade'] 
 
 dic will be same however grade will be removed from dic_copy 
+
+
+` dic_copy = dic`
+
+in this case changes made to dic_copy will be reflected in original dictionary.
