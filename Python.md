@@ -18,4 +18,14 @@ is not 🚫: Returns True if the two objects are not the same, i.e., they have d
 
 Identity operators are often used in Python to compare objects for equality. Since Python objects are created dynamically and stored in memory, identity operators provide a way to compare objects based on their memory address rather than their value. This is particularly useful when working with mutable objects, such as lists and dictionaries, where two objects may have the same value but different memory addresses
 
+# List using +
 
+lst = [1,2,3]
+lst2 = [4,5,6]
+lst + lst2 
+[ 1,2,3,4,5,6]
+
+# List using *
+lst = [1,2,3]
+lst2 = lst *2
+[1,2,3,1,2,3]
