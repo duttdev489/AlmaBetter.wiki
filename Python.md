@@ -8,3 +8,14 @@
 # Slicing 
 * Extracting small portion 
 * element[start: stop: step] ; start is inclusive, end is excluded, step size is for selection
+
+# Identity Operator
+* Identity operators in Python are used to compare the memory addresses of two objects to check if they refer to the same object. These operators evaluate to True or False based on whether the two objects are the same or not. 
+
+is 👥: Returns True if the two objects are the same, i.e., they have the same memory address.
+
+is not 🚫: Returns True if the two objects are not the same, i.e., they have different memory addresses.
+
+Identity operators are often used in Python to compare objects for equality. Since Python objects are created dynamically and stored in memory, identity operators provide a way to compare objects based on their memory address rather than their value. This is particularly useful when working with mutable objects, such as lists and dictionaries, where two objects may have the same value but different memory addresses
+
+
